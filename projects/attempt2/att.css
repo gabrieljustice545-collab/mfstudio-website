@@ -1,0 +1,808 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* max-width: 1200px; */
+}
+body{
+    font-family: Helvetica, sans-serif;
+}
+header{
+    background:white;
+    padding:20px 0;
+    /* position: relative;
+    overflow-x: auto; */
+
+}
+
+nav{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    width: auto;
+    max-width:100%;
+    /* margin: auto; */
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;  
+
+}
+
+.logo h1{
+    font-size:3rem;
+    font-weight:700;
+    font-family: Helvetica, sans-serif;
+}
+
+.nav-links{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:1rem;
+    list-style:none;
+    margin-left:0.70rem;
+    font-size:17px;
+    font-weight:500;
+    overflow: auto;
+    /* position: relative; */
+}
+
+.nav-links a{
+    color:black;
+    font-weight:500;
+    transition:.2s;
+    text-decoration:none;
+}
+
+.nav-links a:hover{
+    color:#2b67f6;
+}
+
+.language-btn{
+    padding:10px 20px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:white;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.language-btn:hover{
+    background:#2b67f6;
+    color:white;
+}
+.hero{
+    /* margin-top:900px; */
+    margin:5px auto;
+    width:95%;
+    padding:30px 0;
+}
+.hero-content{
+    background: url("/projects/Project\ pic/main1.jpg");
+    background-size:cover;
+    background-position:center;
+    border-radius:25px;
+    display:flex;
+    align-items:center;
+    height:70dvh;
+}
+
+.hero-text{
+    width:70%;
+    /* min-width: fit-content; */
+    /* margin-bottom:20px; */
+    background:linear-gradient( to left,
+    transparent 30%,
+     rgba(28, 212, 203, 0.007) 30%,
+      rgba(99, 226, 220, 0.986) 50%,
+       rgb(194,255,215,0.986))70%;
+       height:70dvh;
+    border-radius:25px;
+    padding: 4%;
+
+}
+.hero-text h1{
+    font-size:64px;
+    line-height:1.1;
+    color:#0d1b3d;
+    font-weight:700;
+}
+.hero-text p{
+    font-size:18px;
+    color:#444;
+    line-height:1.8;
+    /* margin-bottom:35px; */
+    max-width:500px;
+}
+.hotel-info{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    /* flex-direction: row; */
+}
+.hotel-icon{
+    width:60px;
+    height:60px;
+    background:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    color:#245BFF;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+.hotel-info span{
+    font-size:22px;
+    font-weight:600;
+}
+.hero-overlay{
+    display: flex;
+    justify-content: space-around;
+    background-color: white; 
+    border-radius: 0.70rem;
+    max-width:95%;
+    margin: 0 auto;  
+    position: relative;
+    bottom: 5rem;
+    border: 1px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    flex-wrap: wrap;
+    /* height: 10rem; */
+    /* flex-direction: column; */
+}
+.facility-section{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items:center;
+    flex-wrap: wrap;
+    /* margin: auto ; */
+    /* background-color: yellow; */
+    /* overflow: visible; */
+}
+
+h3{
+    font-size: 25px;
+    font-weight: 600;
+    margin: 1rem 0 0.70rem 1rem;
+}
+.facility-info{
+    display: flex;
+    gap: 1.3rem;
+    position: relative;
+    flex-wrap: wrap;
+    /* width: auto; */
+    /* max-width: 20%; */
+    /* background-color: green; */
+}
+
+.facility-info .swim{
+    /* margin-left: 1.5rem; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 2;
+    /* margin-top: 10px; */
+}
+.swim span{
+    border: 1px solid blue;
+    background-color: fff;
+    padding: 4px;
+    border-radius: 5px;
+}
+.facility-info .wifi{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     line-height: 1.8;
+}
+.wifi span{
+    border: 1px solid orangered;
+    background-color: fff;
+    padding: 4px;
+    border-radius: 5px;
+}
+.facility-info .Ac{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     line-height: 1.8;
+}
+.Ac span{
+    border: 1px solid rgb(230, 93, 13);
+    background-color: fff;
+    padding: 6px;
+    border-radius: 5px;
+}
+.facility-info .dinner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.8;
+}
+.dinner span{
+    border: 1px solid rgb(247, 83, 24);
+    background-color: fff;
+    padding: 6px;
+    border-radius: 5px;
+}
+hr{
+    display: flex;
+    width: 0;
+    margin: 15px;
+    /* flex-direction: column; */
+    /* border: 1px solid red; */
+    /* background-color: red; */
+    /* margin-left: 10px; */
+    /* height: 80% ; */
+    /* height: ; */
+}
+.hotel-location{
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: auto ;
+    /* width: auto; */
+    /* background-color: rgb(214, 16, 16); */
+    /* overflow-x: hidden; */
+    /* height: 100%vh; */
+}
+.location-icon p{
+    margin-left: 10px;
+}
+.location-icon select{
+    margin-left: 19px;
+    border: none;
+}
+.location-icon span{
+    font-weight: 700;
+    font-size: 15px;
+}
+.results-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: auto;
+    /* max-width: 50%; */
+    /* height: 8.5rem; */
+    /* position: relative; */
+    /* background-color: purple; */
+    /* overflow:hidden; */
+    
+
+}
+.result-text{
+    margin: 2em;
+    display: flex;
+    gap: 1rem;
+    /* max-width: 80%; */
+    /* height: 100dvh; */
+    /* background-color: rgb(196, 48, 48); */
+    /* overflow: hidden; */
+}
+.result-text .text{ 
+    color: blue;
+    width:70%;
+    /* margin-right: 10rem; */
+
+}
+.results-section .photo{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    bottom: 1rem;
+    /* flex-wrap: wrap; */
+}
+.results-section .photo img{
+        height: 3.5rem;
+        width: 3.5rem;
+        border-radius: 50%;
+}
+.photo {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    /* margin: auto;  */
+    /* background-color: pink; */
+    /* height: 500px; */
+    /* width: auto; */
+    /* max-width: 100%; */
+    
+} 
+.photo img{
+    display: flex;
+    position: relative;
+    margin: auto;
+    width: auto;
+    max-width: 100%;
+    flex-direction: row;
+    overflow: hidden;
+    /* flex-wrap: wrap; */
+}
+
+.photo .plus-icon span{
+    position: relative;
+    left: 0.90rem;
+    font-size: 3rem;
+    color: blue;
+}
+.plus-icon .text{
+    color: blue;
+    margin-left: 15px;
+}
+.photo .plus-icon{
+    background-color: white ;
+    border: 1px solid rgb(197, 187, 187);
+    border-radius: 50%;
+    height: 3.5rem;
+    width: 3.5rem;
+}
+.main{
+    margin:5px auto;
+    width:90%;
+    padding:20px 0;
+    position: relative;
+    bottom:6rem;
+    background-color: white;
+} 
+.main .text h1{
+    /* background-color: #2b67f6; */
+    margin-bottom:1.4rem;
+    display: flex;
+    justify-content: center;
+}
+
+.city-images{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:1rem;
+    background-color: white;
+}
+.img1-text{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    background-color: white;
+    width: 100%;
+    border-radius: 8px;
+    position: relative;
+    top:67% ;
+    border: 1px solid dddd;
+    box-shadow:0 15px 20px  rgba(0, 0, 0, 0.3) ;
+}
+.img1-text .text-info{
+    line-height: 1.4;
+    margin: 10px auto;
+}
+.text-info .bot span{
+    margin-right: 4px;
+}
+h4{
+    color: red;
+}
+.city-images .image1{
+    background-size:cover;
+    background-position:center;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    height:30vh;
+    width: 30vw;
+    background: url("/projects/Project\ pic/img1.jpg");
+    border: 1px solid white;
+    box-shadow:0 15px 20px  rgba(0, 0, 0, 0.3) ;
+    /* margin: auto; */
+} 
+.city-images .image2{
+    background-size:cover;
+    background-position:center;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    height:30dvh;
+    width: 30dvw;
+    background: url("/projects/Project\ pic/main1.jpg");
+    border: 1px solid white;
+    box-shadow:0 15px 20px  rgba(0, 0, 0, 0.3) ;
+} 
+
+.img2-text{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    background-color: white;
+    width: 100%;
+    border-radius: 8px;
+    position: relative;
+    top:67% ;
+    border: 1px solid dddd;
+    box-shadow:0 15px 20px  rgba(0, 0, 0, 0.3) ;
+}
+.img2-text .text-info{
+    line-height: 1.4;
+    margin: 10px auto;
+}
+.text-info .bot span{
+    margin-right: 4px;
+}
+
+.city-images .image3{
+    background-size:cover;
+    background-position:center;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    height:30dvh;
+    width: 30dvw;
+    background: url("/projects/Project\ pic/image3.jpg");
+} 
+.img3-text{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    background-color: white;
+    width: 100%;
+    border-radius: 8px;
+    position: relative;
+    top:67% ;
+    border: 1px solid dddd;
+    box-shadow:0 15px 20px  rgba(0, 0, 0, 0.3) ;
+}
+.img3-text .text-info{
+    line-height: 1.4;
+    margin: 10px auto;
+}
+.text-info .bot span{
+    margin-right: 4px;
+}
+.main3-container{
+    display: flex;
+    max-width: 90%;
+    margin: auto;
+    position:relative;
+    /* background-color: greenyellow; */
+    /* flex-direction: column; */
+    /* justify-content: center; */
+    /* height: 100dvh; */
+}
+.main3-info{
+    display: flex;
+    gap: 1rem;
+    position: relative;
+    width: 95%;
+    align-items: center;
+    margin: auto;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* background-color: purple; */
+}
+
+
+.resort-suprises{
+    display: flex;
+    line-height: 1.2;
+    width: 45%;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    /* background-color: brown; */
+    margin-right: 6rem ; 
+    margin-bottom: 1rem;
+    /* align-items: center; */
+}
+.resort-video{
+    display:flex;
+    flex-direction:column;
+    width:45%;
+    position: relative;
+    justify-content: center;
+    /* background-color: yellow; */
+}
+
+.resort-video video{
+    display: flex;
+    border-radius: 5%;
+    position: relative; 
+    align-items: center;
+    /* justify-content: center;  */
+    flex-direction: column;
+
+}
+.resort-video-images{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.vid-img3{
+    background: url("/projects/Project\ pic/main1.jpg");
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    background-size: cover;
+}
+
+.vid-img2{
+    background: url("/projects/Project\ pic/image2.jpg");
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+}
+.vid-img1{
+    background: url("/projects/Project\ pic/main1.jpg");
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+}
+.vid-img4{
+    background: url("/projects/Project pic/Miracle Resort pool 2.jpg");
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+}
+.vid-img5{
+    background: url("/img5.jpg");
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+}
+.resort-video span{
+    display: flex;
+    justify-content: center;
+    /* background-color: green; */
+}
+.resort-info{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-direction: row;
+}
+.resort-icon{
+    width: 40px;
+    height:40px;
+    background:rgb(170, 164, 228);
+    border-radius:50%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    /* flex-direction: row; */
+    /* gap: 100px; */
+    font-size:24px;
+    color:#245BFF;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+.main4-container{
+    margin:5px auto;
+    padding:30px 0;
+    display: flex;
+    max-width: 90%;
+    position:relative;
+    /* background-color: pink; */
+} 
+.main4-info{
+    display: flex;
+    justify-content: space-between;
+    gap: 2.5rem;
+    position: relative;
+    width: 95%;
+    margin: auto;
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+    /* background-color: brown; */
+    /* align-items: center; */
+}
+.main4-images{
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    position: relative;
+    /* background-color: yellow; */
+    top: 20px;
+}
+.main4-images img{
+    max-width: 32%;
+    height: 340px;
+    width: 180px;
+    border-radius: 1rem;
+    position: relative;
+}
+.mid-img{
+    position: relative;
+    bottom: 50px;
+}
+.main4-rating{
+    position: absolute;
+    background-color:white;
+    line-height: 1.5;
+    padding: 15px;
+    border-radius: 1rem;
+    border: 1px solid white;
+    box-shadow: 0 15px 20px rgba(0, 0, 0.3);
+    bottom: 10px;
+    left: 70px;
+    right: 50px;
+}
+.review{
+    display: flex;
+}
+
+.main4-rating button{
+    font-size: 18px;
+    font-weight: 600;
+    padding: 3px;
+    color: white;
+    margin-top: 6px;
+    border-radius: 11%;
+    background-color: orange;
+}
+
+.main4-text{
+    line-height: 1.8;
+    margin-left: 1.5rem;
+    max-width: 30%;
+    /* background-color: red; */
+    /* flex-direction: column; */
+    /* text-align: center; */
+    /* position: relative; */
+
+}
+.main4-text h4{
+    font-weight: 600;
+    font-size: 20px;
+}
+.main4-text h1{
+    font-weight: 700;
+    font-size: 37px;
+}
+.main5-container{
+    background-color: rgb(197, 238, 241);
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    max-width: 92%;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    /* top: 20px; */
+    /* position: relative; */
+    
+
+}
+.main5-info{
+    background-color: white;
+    border: 1px solid white;
+    box-shadow: 0 1px 15px rgb(0.0, 0.0, 0.2);
+    border-radius: 10px;
+    width:90%; 
+    margin:auto;
+    position: relative;
+    display: flex;
+    justify-content:center;
+    padding: 20px;
+    flex-direction: column;
+    /* top: 10px; */
+    /* margin-top: 10px; */
+    /* align-items: center; */
+
+}
+.airlines-info{
+    display: flex;
+    gap : 3.8rem;
+}
+.airlines{
+
+}
+.float-image{
+    display: flex;
+    position: absolute;
+    /* background-color: red; */
+    bottom:1px ;
+    right:30px;
+
+
+}
+ .float-image img{
+    /* position: absolute; */
+    /* top: 0; */
+}  
+footer{
+    /* display: flex; */
+    max-width:92%;
+    margin:auto;
+    margin-top:20px;
+    flex-wrap: wrap;
+    /* background-color: rebeccapurple; */
+}
+.footer-info .info-text{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    /* background-color: green; */
+}
+.search{
+    padding: 8px;
+    display: flex;
+    gap: 1rem;
+}
+.search input{
+    padding: 6px;
+    border-radius: 10px;
+}
+.search button{
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    padding: 0 15px;
+}
+.more-info{
+    line-height: 1.3;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.mfstudio .social-links{
+    display: flex;
+    gap: 20px;
+}
+.mfstudio .social-links div{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: green;
+}
+.more-info .more-links{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    line-height: 1.3;
+}
+.more-links ul li{
+    list-style: none;
+}
+.more-links a{
+    text-decoration: none;
+}
+.more-info .support{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    line-height: 1.8;
+}
+.support ul li{
+    list-style: none;
+    line-height: 1.5;
+}
+.support a{
+    text-decoration: none;
+}
+.more-info .contact-us{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.contact-us a{
+    text-decoration: none;
+}
+.bottom-footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.bottom-footer .bot{
+    margin-right: 700px ;
+
+}
